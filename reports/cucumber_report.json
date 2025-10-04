@@ -1,0 +1,198 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "automating-the-hotel-booking-in-adactin;login-page-verification",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Login page verification",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 574460399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "navigate to Adactin hotel app",
+            "match": {
+              "location": "file:\\C:\\Users\\Mohan\\VS%20CODE\\Adactin\\tests\\stepdef\\adactin.step.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3686614500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "enter username and password",
+            "match": {
+              "location": "file:\\C:\\Users\\Mohan\\VS%20CODE\\Adactin\\tests\\stepdef\\adactin.step.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 95434400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "click login btn",
+            "match": {
+              "location": "file:\\C:\\Users\\Mohan\\VS%20CODE\\Adactin\\tests\\stepdef\\adactin.step.js:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 473162099
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "automating-the-hotel-booking-in-adactin;search-hotel-page",
+        "keyword": "Scenario",
+        "line": 9,
+        "name": "Search hotel page",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 563642699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "select location",
+            "match": {
+              "location": "file:\\C:\\Users\\Mohan\\VS%20CODE\\Adactin\\tests\\stepdef\\adactin.step.js:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 36685899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "select hotels",
+            "match": {
+              "location": "file:\\C:\\Users\\Mohan\\VS%20CODE\\Adactin\\tests\\stepdef\\adactin.step.js:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 21287600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "select room type",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "number of rooms",
+            "match": {
+              "location": "file:\\C:\\Users\\Mohan\\VS%20CODE\\Adactin\\tests\\stepdef\\adactin.step.js:44"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "check in date",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "check out date",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "adult per room",
+            "match": {
+              "location": "file:\\C:\\Users\\Mohan\\VS%20CODE\\Adactin\\tests\\stepdef\\adactin.step.js:57"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "child per room",
+            "match": {
+              "location": "file:\\C:\\Users\\Mohan\\VS%20CODE\\Adactin\\tests\\stepdef\\adactin.step.js:61"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "click search btn",
+            "match": {
+              "location": "file:\\C:\\Users\\Mohan\\VS%20CODE\\Adactin\\tests\\stepdef\\adactin.step.js:65"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "automating-the-hotel-booking-in-adactin",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Automating the Hotel booking in Adactin",
+    "tags": [],
+    "uri": "tests\\features\\adactin.feature"
+  }
+]
